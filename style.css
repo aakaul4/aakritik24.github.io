@@ -1,0 +1,261 @@
+/* ======================= */
+/* General Styles */
+/* ======================= */
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #fdfdfd;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ======================= */
+/* Navigation Bar */
+/* ======================= */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #2a2a2a;
+    text-decoration: none;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-menu li a:hover {
+    background-color: #f0f0f0;
+    color: #000;
+}
+
+/* ======================= */
+/* Sections */
+/* ======================= */
+section {
+    padding: 60px 0;
+    border-bottom: 1px solid #eee;
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+h2 {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #0056b3; /* A nice accent color */
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+h3 {
+    font-size: 1.6em;
+    font-weight: 600;
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+h4 {
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #0056b3; /* Use accent color for card titles */
+}
+
+/* ======================= */
+/* Hero Section */
+/* ======================= */
+.hero {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.hero h2 {
+    font-size: 1.8em;
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 25px;
+    border: none;
+}
+
+.hero-intro {
+    font-size: 1.1em;
+    color: #444;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ======================= */
+/* Project Grid & Cards */
+/* ======================= */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.project-card,
+.cert-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+.skills-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.skill-pill {
+    background: #e6f0ff; /* Light blue accent */
+    color: #0056b3;      /* Dark blue text */
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+/* ======================= */
+/* Certifications */
+/* ======================= */
+.cert-card ul {
+    padding-left: 20px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+.cert-card li {
+    margin-bottom: 8px;
+    color: #444;
+}
+
+/* ======================= */
+/* Contact Section */
+/* ======================= */
+#contact {
+    text-align: center;
+}
+
+#contact p {
+    font-size: 1.1em;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-button {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #007bff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #0056b3;
+}
+
+/* ======================= */
+/* Footer */
+/* ======================= */
+.footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: #f9f9f9;
+    color: #777;
+    margin-top: 40px;
+    border-top: 1px solid #e0e0e0;
+    font-size: 0.9em;
+}
+
+/* ======================= */
+/* Responsive Design */
+/* ======================= */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none; /* Simple responsive hide, can be replaced with hamburger */
+    }
+
+    .hero h1 {
+        font-size: 2.5em;
+    }
+
+    .hero h2 {
+        font-size: 1.5em;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
